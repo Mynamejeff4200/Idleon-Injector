@@ -12,6 +12,8 @@ import { Config } from "./views/Config.js";
 import { Account } from "./views/Account.js";
 import { DevTools } from "./views/DevTools.js";
 import { Search } from "./views/Search.js";
+import { Inventory } from "./views/Inventory.js";
+import { Storage } from "./views/Storage.js";
 
 const { div, main } = van.tags;
 
@@ -21,6 +23,8 @@ const viewFactories = {
     [VIEWS.ACCOUNT.id]: Account,
     [VIEWS.DEVTOOLS.id]: DevTools,
     [VIEWS.SEARCH.id]: Search,
+    [VIEWS.INVENTORY.id]: Inventory,
+    [VIEWS.STORAGE.id]: Storage,
 };
 
 export const App = () => {
@@ -39,6 +43,8 @@ export const App = () => {
         if (e.key === "3") store.app.activeTab = VIEWS.CONFIG.id;
         if (e.key === "4") store.app.activeTab = VIEWS.SEARCH.id;
         if (e.key === "5") store.app.activeTab = VIEWS.DEVTOOLS.id;
+        if (e.key === "6") store.app.activeTab = VIEWS.INVENTORY.id;
+        if (e.key === "7") store.app.activeTab = VIEWS.STORAGE.id;
 
         if (e.key === "/") {
             e.preventDefault();

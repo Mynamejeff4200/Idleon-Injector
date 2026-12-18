@@ -110,6 +110,26 @@ export const Icons = {
             ...props,
         }),
 
+    Backpack: (props) =>
+        SvgBase(
+            [
+                path({ d: "M9 6V4a3 3 0 0 1 6 0v2" }),
+                rect({ x: "4", y: "6", width: "16", height: "16", rx: "3" }),
+                path({ d: "M8 13h8v4H8z" }),
+            ],
+            { "stroke-width": "2", "aria-hidden": "true", ...props }
+        ),
+
+    Chest: (props) =>
+        SvgBase(
+            [
+                path({ d: "M3 10a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v10H3z" }),
+                line({ x1: "3", y1: "12", x2: "21", y2: "12" }),
+                rect({ x: "10", y: "10", width: "4", height: "5", rx: "1" }),
+            ],
+            { "stroke-width": "2", "aria-hidden": "true", ...props }
+        ),
+
     GitHub: (props) =>
         SvgBase(
             path({

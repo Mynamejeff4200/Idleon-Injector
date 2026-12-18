@@ -34,6 +34,24 @@ function setupGameRoutes(app, gameBridge) {
         }
     });
 
+    app.post("/api/game/item-icons", async (req, res) => {
+        const { ids } = await req.json();
+        if (!Array.isArray(ids) || !ids.every((id) => typeof id === "string" && id.length > 0)) {
+            return res.status(400).json({ error: "ids must be an array of non-empty strings" });
+        }
+
+        try {
+            const result = await gameBridge.callHelper("getItemIcons", [ids]);
+            if (result.error) {
+                return res.status(500).json({ error: "Failed to read item icons", details: result.error.text });
+            }
+            res.json({ icons: result.value });
+        } catch (err) {
+            log.error("Error in /api/game/item-icons:", err);
+            res.status(500).json({ error: err.message });
+        }
+    });
+
     app.post("/api/game/gga/read", async (req, res) => {
         const { path } = await req.json();
         if (!path || typeof path !== "string") {

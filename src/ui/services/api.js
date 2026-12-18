@@ -158,6 +158,20 @@ export async function readCList(path) {
 }
 
 /**
+ * Read item icons as PNG data URLs (null for items without an icon).
+ * @param {string[]} ids
+ * @returns {Promise<Record<string, string|null>>}
+ */
+export async function fetchItemIcons(ids) {
+    const data = await _request("/game/item-icons", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ids }),
+    });
+    return data.icons || {};
+}
+
+/**
  * Read selected entries from a large GGA object map.
  * The "gga." prefix is automatically prepended to rootPath.
  * @param {string} rootPath - e.g. "ItemDefinitionsGET.h"

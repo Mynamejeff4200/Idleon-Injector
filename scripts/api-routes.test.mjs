@@ -59,6 +59,7 @@ test("API setup retains every endpoint and does not evaluate the game during reg
             "POST /api/game/gga/read-many",
             "POST /api/game/gga/write",
             "POST /api/game/gga/write-many",
+            "POST /api/game/item-icons",
             "POST /api/open-url",
             "POST /api/search",
             "POST /api/toggle",

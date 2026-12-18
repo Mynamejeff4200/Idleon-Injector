@@ -14,6 +14,8 @@ const SHORTCUTS_TOOLTIP_TEXT =
     "3 - Config\n" +
     "4 - Search\n" +
     "5 - Chromedebug\n" +
+    "6 - Inventory\n" +
+    "7 - Storage\n" +
     "/ - Focus search\n" +
     "Ctrl+S - Save config (Config tab)\n";
 
@@ -98,6 +100,8 @@ export const Sidebar = () => {
             { class: "nav-menu" },
             NavBtn(VIEWS.CHEATS, Icons.Cheats),
             NavBtn(VIEWS.ACCOUNT, Icons.Account),
+            NavBtn(VIEWS.INVENTORY, Icons.Backpack),
+            NavBtn(VIEWS.STORAGE, Icons.Chest),
             NavBtn(VIEWS.CONFIG, Icons.Config),
             NavBtn(VIEWS.SEARCH, Icons.Search),
             NavBtn(VIEWS.DEVTOOLS, Icons.DevTools),
