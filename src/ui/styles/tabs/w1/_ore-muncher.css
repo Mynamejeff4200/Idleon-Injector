@@ -1,0 +1,9 @@
+/* W1 - Ore Muncher */
+/* .account-row / __sub-label → _account-pages.css */
+
+/* Food effects and feed costs are long; wrap them instead of truncating. */
+.ore-muncher-row .account-row__sub-label {
+    white-space: normal;
+    overflow: visible;
+    overflow-wrap: anywhere;
+}

@@ -24,6 +24,7 @@ These terms distinguish concepts used throughout the project. Follow the linked 
 | Pet token           | A saved Normal-tier pet bonus, capped by owned token sources, that works without the injector.     |
 | Cape vine           | Cathie's W4 display of deposited capes; every cape on it adds a passive bonus.                     |
 | Golden Vine         | One of the first cape vine slots; a cape there gives its full bonus instead of a quarter.          |
+| Ore Muncher         | A W1 creature on a mining map; feeding it ores levels foods that give account bonuses.             |
 | Monitor             | A subscription to observe a game value over time.                                                  |
 | Session update      | A configuration change applied to the running session.                                             |
 | Saved configuration | User overrides written to disk for later runs.                                                     |

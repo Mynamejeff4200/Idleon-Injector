@@ -11,6 +11,7 @@ import { StarSignsTab } from "./w1/StarSignsTab.js";
 import { CompanionsTab } from "./w1/CompanionsTab.js";
 import { EventshopTab } from "./w1/EventshopTab.js";
 import { BribesTab } from "./w1/BribesTab.js";
+import { OreMuncherTab } from "./w1/OreMuncherTab.js";
 import { createComingSoonPlaceholder, renderLazyPanes, renderTabNav } from "./tabShared.js";
 
 const { div } = van.tags;
@@ -24,6 +25,7 @@ const W1_SUBTABS = [
     { id: "companions", label: "PETS", component: CompanionsTab },
     { id: "eventshop", label: "EVENTSHOP", component: EventshopTab },
     { id: "bribes", label: "BRIBES", component: BribesTab },
+    { id: "ore-muncher", label: "ORE MUNCHER", component: OreMuncherTab },
 ];
 
 export const W1Tab = () => {
